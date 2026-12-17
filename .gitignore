@@ -3,3 +3,4 @@
 __pycache__/
 shop/shop.db
 mlruns/
+mlflow.db
