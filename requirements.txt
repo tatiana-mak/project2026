@@ -7,3 +7,5 @@ pytest
 httpx
 pydantic-ai
 python-dotenv
+pydantic-eval
+streamlit

@@ -54,7 +54,7 @@ with mlflow.start_run(run_name= 'base'):
     mlflow.log_metric("accuracy", acc)
 
     
-    mlflow.sklearn.log_model(model, "model")
+    mlflow.sklearn.log_model(model, "model", registered_model_name= 'req_classifier')
 
 
 print(f"Accuracy: {acc:.4f}")
