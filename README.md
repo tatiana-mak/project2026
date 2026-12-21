@@ -145,3 +145,18 @@ streamlit run app/chat.py
 Время: в среднем 22с на прогон
 
 
+
+## Проверка с чистого клона
+
+git clone https://github.com/tatiana-mak/project2026.git test_clone
+cd test_clone
+pip install -r requirements.txt
+python -c "import sqlite3; sqlite3.connect('shop/shop.db').executescript(open('shop/shop.sql', encoding='utf-8').read())"
+python pipeline/prepare.py
+python pipeline/evaluate.py
+python pipeline/validate.py
+python pipeline/publish.py
+pytest
+
+Результат: проверка прошла успешно
+
